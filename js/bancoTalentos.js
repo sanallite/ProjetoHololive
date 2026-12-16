@@ -562,7 +562,7 @@ const talentos = [
         clipes: [
             '6W749jRBg-4?si=I1A-vVfz-zLkFhoo', // daydream
             'sTxcH54jhPk?si=dun8eiHjFduicMJQ', // souten ni moyu
-            'O5h6haVYSYQ?si=wERcSVwOurYMmZRH', // suki suki daisuki
+            'Kr2lbQwHQeY', // way 2 u
             idRise
         ],
         historia: `<h3>Audição</h3>
