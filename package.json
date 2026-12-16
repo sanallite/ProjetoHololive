@@ -12,9 +12,14 @@
   "license": "GPL-3.0-only",
   "type": "module",
   "dependencies": {
-    "firebase": "^11.5.0"
+    "firebase": "^13.5.1"
   },
   "devDependencies": {
     "vite": "^6.4.3"
+  },
+  "allowScripts": {
+    "@firebase/util@1.15.4": true,
+    "esbuild@0.25.11": true,
+    "protobufjs@7.6.6": true
   }
 }
